@@ -1,0 +1,22 @@
+name: Good First Issue
+description: Work on a beginner-friendly task
+labels: ["good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to contribute! This issue is designed for beginners.
+  - type: textarea
+    id: what-to-do
+    attributes:
+      label: What needs to be done?
+      description: Describe the task clearly.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have read the contribution guide.
+        - label: I am a student or first-time contributor.
